@@ -244,7 +244,7 @@ function renderWant(){$('#want').innerHTML=WANT.map(([v,l])=>`<button type="butt
 function safeUrl(u){u=String(u||'');return /^https:\/\//i.test(u)?u:'';}
 const KW={ai:/\b(ai (trainer|tutor|data|writer|evaluat)|annotat|labell?ing|labell?er|rlhf|llm|rater|evaluator|prompt engineer|data (collection|specialist))/i,
 entry:/data entry|typist|virtual assistant|administrative|admin assistant|data clerk|back office|data processor|bookkeep/i,
-design:/graphic|designer|illustrat|visual design|motion design|canva|brand design|ui\/ux|\bux\b|\bui\b|creative/i,
+design:/graphic|(?<!software |web |game |system |solution |hardware |instructional )designer|illustrat|visual design|motion design|canva|brand design|ui\/ux|ux\/ui|photoshop|figma/i,
 lang:/swahili|translat|transcri|linguist|interpreter|locali[sz]ation|language/i,
 data:/data analy|analytics|business intelligence|power bi|tableau|\bsql\b|statistic|data scien|reporting analyst/i,
 survey:/survey|research participant|user test|tester|\bqa\b|quality assurance/i,
@@ -257,7 +257,9 @@ async function getJobs(force){
   const src=[
    ['Remotive','https://remotive.com/api/remote-jobs?limit=600',j=>(j.jobs||[]).map(x=>({id:'rv'+x.id,t:x.title,c:x.company_name,u:x.url,loc:x.candidate_required_location,d:x.publication_date,ty:x.job_type,tg:[x.category,...(x.tags||[])].join(' '),pay:x.salary}))],
    ['Remote OK','https://remoteok.com/api',j=>(Array.isArray(j)?j:[]).filter(x=>x&&x.id&&x.position).map(x=>({id:'ro'+x.id,t:x.position,c:x.company,u:x.url||x.apply_url,loc:x.location,d:x.date,ty:'',tg:(x.tags||[]).join(' '),pay:x.salary_min?('$'+x.salary_min+'–'+x.salary_max+'/yr'):''}))],
-   ['Jobicy','https://jobicy.com/api/v2/remote-jobs?count=100',j=>(j.jobs||[]).map(x=>({id:'jc'+x.id,t:x.jobTitle,c:x.companyName,u:x.url,loc:x.jobGeo,d:x.pubDate,ty:[].concat(x.jobType||[]).join(' '),tg:[].concat(x.jobIndustry||[]).join(' ')+' '+strip(x.jobExcerpt).slice(0,200),pay:x.annualSalaryMin?('$'+x.annualSalaryMin+'–'+x.annualSalaryMax+'/yr'):''}))]];
+   ['Jobicy','https://jobicy.com/api/v2/remote-jobs?count=100',j=>(j.jobs||[]).map(x=>({id:'jc'+x.id,t:x.jobTitle,c:x.companyName,u:x.url,loc:x.jobGeo,d:x.pubDate,ty:[].concat(x.jobType||[]).join(' '),tg:[].concat(x.jobIndustry||[]).join(' ')+' '+strip(x.jobExcerpt).slice(0,200),pay:x.annualSalaryMin?('$'+x.annualSalaryMin+'–'+x.annualSalaryMax+'/yr'):''}))],
+   ['Jobicy','https://jobicy.com/api/v2/remote-jobs?count=50&geo=anywhere',j=>(j.jobs||[]).map(x=>({id:'jc'+x.id,t:x.jobTitle,c:x.companyName,u:x.url,loc:x.jobGeo,d:x.pubDate,ty:[].concat(x.jobType||[]).join(' '),tg:[].concat(x.jobIndustry||[]).join(' ')+' '+strip(x.jobExcerpt).slice(0,200),pay:x.annualSalaryMin?('$'+x.annualSalaryMin+'–'+x.annualSalaryMax+'/yr'):''}))],
+   ['Jobicy','https://jobicy.com/api/v2/remote-jobs?count=50&geo=emea',j=>(j.jobs||[]).map(x=>({id:'jc'+x.id,t:x.jobTitle,c:x.companyName,u:x.url,loc:x.jobGeo,d:x.pubDate,ty:[].concat(x.jobType||[]).join(' '),tg:[].concat(x.jobIndustry||[]).join(' ')+' '+strip(x.jobExcerpt).slice(0,200),pay:x.annualSalaryMin?('$'+x.annualSalaryMin+'–'+x.annualSalaryMax+'/yr'):''}))]];
   const res=await Promise.allSettled(src.map(([n,u,f])=>fetch(u).then(r=>r.json()).then(j=>f(j).map(x=>({...x,s:n})))));
   const all=[];res.forEach(r=>{if(r.status==='fulfilled')all.push(...r.value);});
   if(!all.length)throw new Error('none');
@@ -267,7 +269,7 @@ async function getJobs(force){
     jobs.push({id:x.id,t:strip(x.t).slice(0,140),c:strip(x.c).slice(0,80),u,loc:strip(x.loc).slice(0,80)||'Worldwide',d:String(x.d||'').slice(0,10),ty:strip(x.ty).replace(/_/g,' '),tg:strip(x.tg).slice(0,300),pay:strip(x.pay).slice(0,60),s:x.s,k:kn});}
   jobs.sort((a,b)=>b.d.localeCompare(a.d));at=Date.now();
   try{localStorage.setItem('rk-jobs',JSON.stringify({at,jobs}))}catch(e){}
-  return res.filter(r=>r.status==='fulfilled').length+' of 3 boards';
+  return 'ok';
 }
 function matches(j){const txt=j.t+' '+j.tg+' '+j.ty;
   const f=jf.trim().toLowerCase();if(f&&!(txt+' '+j.c).toLowerCase().includes(f))return false;
