@@ -139,7 +139,7 @@ h2{font-size:clamp(24px,3.4vw,32px);margin-bottom:6px}
 const P=[
 {id:'micro1',n:'micro1',c:'ai',k:'yes',w:'Expert AI trainer roles in law, health, finance, coding and data. You check and improve AI answers in your field.',pay:'Per contract; expert roles pay well',out:'Deel',need:'Apply to one role, AI-led interview, skills test',u:'https://www.micro1.ai/',t:'Apply for roles that match your degree, like statistics or economics.'},
 {id:'opentrain',n:'OpenTrain AI',c:'ai',k:'yes',w:'Marketplace where companies post AI data jobs: labelling, QA, expert reviews.',pay:'About $6–14/hr general, $100+/hr for experts',out:'Kenyan bank account',need:'Profile, then apply to each posting',u:'https://www.opentrain.ai/',t:'Many postings are open to Kenya. Filter by country when you browse.'},
-{id:'mindrift',n:'Mindrift',c:'ai',k:'check',w:'AI training tasks and expert data projects (formerly Toloka experts).',pay:'About $5–25/hr',out:'PayPal or Payoneer, paid on the 5th and 20th',need:'Sign up, qualification tests',u:'https://mindrift.ai/',t:'Says it is open worldwide; confirm Kenya on its sign-up page.'},
+{id:'mindrift',n:'Mindrift',c:'ai',k:'no',w:'AI training tasks and expert data projects (formerly Toloka experts).',pay:'About $5–25/hr',out:'PayPal or Payoneer, paid on the 5th and 20th',need:'Sign up, qualification tests',u:'https://mindrift.ai/',t:'New sign-ups were closed as of November 2026. Check back later.'},
 {id:'alignerr',n:'Alignerr',c:'ai',k:'check',w:'AI training for experts, run by Labelbox.',pay:'About $25–120/hr',out:'Weekly',need:'Apply, assessment',u:'https://www.alignerr.com/',t:'Kenya is not confirmed either way.'},
 {id:'meridial',n:'Invisible (Meridial)',c:'ai',k:'check',w:'AI training roles, including Swahili language specialist.',pay:'About $6–65/hr, partly set by location',out:'Not stated',need:'Apply to a role',u:'https://invisibletech.ai/',t:'Listed as worldwide. The Swahili roles are your best angle.'},
 {id:'tamborin',n:'Tamborin AI',c:'ai',k:'check',w:'AI answer rating, Swahili rating, specialist reasoning projects.',pay:'Claims $20–100/hr',out:'USD weekly',need:'Sign up',u:'https://tamborin.io/',t:'Its Kenya claims come from its own blog. Check reviews before spending time.'},
@@ -167,13 +167,25 @@ const P=[
 {id:'canva',n:'Canva Creators',c:'design',k:'check',w:'Sell templates and graphics inside Canva and earn when people use them.',pay:'Royalties per use',out:'PayPal or bank',need:'Portfolio application',u:'https://www.canva.com/creators/',t:'Check the current list of countries on its application page.'},
 {id:'dribbble',n:'Dribbble jobs',c:'design',k:'yes',w:'Remote design jobs and freelance projects from design teams worldwide.',pay:'Per job',out:'Set by each client',need:'Portfolio of your best work',u:'https://dribbble.com/jobs?location=Anywhere',t:'Filter for Anywhere and check each job says worldwide.'},
 {id:'behance',n:'Behance (Adobe)',c:'design',k:'yes',w:'Portfolio site with freelance and full-time design jobs.',pay:'Per job',out:'Set by each client',need:'Portfolio projects',u:'https://www.behance.net/joblist',t:'Post 3 to 6 strong projects before applying; clients judge the portfolio first.'},
+{id:'pia',n:'TELUS Internet Assessor (Kenya)',c:'niche',k:'yes',w:'Rate search results, ads and feeds for the Kenyan market. Only people who live in Kenya can do the Kenya version.',pay:'Hourly, part-time (about 10–20 hrs a week)',out:'Bank or Payoneer',need:'Application and a 2-part exam',u:'https://www.google.com/search?q=TELUS+%22Personalized+Internet+Assessor%22+Kenya',t:'Low competition because it is tied to Kenya. Study the guidelines before the exam.'},
+{id:'welo',n:'Welo Data Swahili AI trainers',c:'niche',k:'yes',w:'Swahili AI training and evaluation pool for Kenya, Tanzania and DR Congo.',pay:'Per project',out:'Not stated',need:'Join the talent pool, then project tests',u:'https://welodata.ai/',t:'Few people can do fluent Swahili AI work. Join the pool so projects find you.'},
+{id:'swvoice',n:'Swahili voice and speech data',c:'niche',k:'yes',w:'Record or transcribe Swahili and Kenyan English speech for AI. Run in short projects by CrowdGen, OneForma, TELUS and RWS TrainAI.',pay:'Reported $8–25/hr per project',out:'PayPal, Payoneer or bank',need:'Apply per project, short test',u:'https://www.google.com/search?q=Swahili+voice+recording+transcription+project+remote+Kenya',t:'Projects open and close in weeks. Check every few days and apply fast.'},
+{id:'turing',n:'Turing',c:'niche',k:'yes',w:'AI coding evaluation, LLM training tasks and technical writing; listings name Kenya.',pay:'Example: $25 per approved Java task',out:'Bank account',need:'Skills tests per role',u:'https://www.turing.com/jobs',t:'Needs real coding or technical writing skill, so fewer applicants pass.'},
+{id:'testlio',n:'Testlio',c:'niche',k:'yes',w:'Test apps and websites on your phone and report bugs for big brands.',pay:'Per test cycle; experienced testers $10–50',out:'PayPal, Payoneer or bank',need:'Tester application',u:'https://testlio.com/',t:'Kenya is named. Testers with local phones and networks are in demand.'},
+{id:'utest',n:'uTest (Applause)',c:'niche',k:'check',w:'Paid bug hunting and app testing, plus local photo and payment tests.',pay:'Per bug and per test',out:'PayPal or Payoneer',need:'Free profile and short academy course',u:'https://www.utest.com/',t:'Open to African countries. Fill your devices list fully to get invites.'},
+{id:'testbirds',n:'Testbirds',c:'niche',k:'check',w:'App, website and device testing for European companies.',pay:'Per test',out:'PayPal or bank',need:'Tester profile',u:'https://www.testbirds.com/',t:'Recruits from Africa; invites depend on your devices.'},
+{id:'betatesting',n:'BetaTesting',c:'niche',k:'check',w:'Try new apps and give feedback before launch.',pay:'Per test',out:'PayPal or Payoneer',need:'Tester profile',u:'https://betatesting.com/',t:'Accepts testers worldwide.'},
+{id:'waywithwords',n:'Way With Words',c:'niche',k:'check',w:'Transcribe academic and research audio, including African-accented English.',pay:'Per audio minute, by difficulty',out:'Not stated',need:'Transcription test',u:'https://waywithwords.net/',t:'African English speakers are well represented, so your ear is an advantage.'},
+{id:'transcribeme',n:'TranscribeMe',c:'niche',k:'check',w:'Short transcription clips; strong workers move to medical or translation teams.',pay:'About $15–22 per audio hour to start',out:'PayPal',need:'Transcription exam',u:'https://www.transcribeme.com/',t:'Few people stick with it long enough to reach the better-paid teams.'},
+{id:'rwazi',n:'Rwazi',c:'niche',k:'check',w:'African consumer data company collecting local shop, price and speech data through phones.',pay:'Per task',out:'Mobile money or bank, per project',need:'Sign up in its app',u:'https://rwazi.com/',t:'Built for Africa, so the work is local and the crowd is small.'},
+{id:'signvrse',n:'Signvrse',c:'niche',k:'check',w:'Kenyan startup building sign language AI; sometimes needs Kenyan Sign Language data.',pay:'Per project',out:'Not stated',need:'Kenyan Sign Language skills',u:'https://www.google.com/search?q=Signvrse+Kenya',t:'Only for people who know Kenyan Sign Language, so almost no competition.'},
 {id:'outlier',n:'Outlier',c:'ai',k:'no',w:'AI training run by Scale AI.',pay:'—',out:'—',need:'—',u:'https://outlier.ai/',t:'Kenya is not on its country list (effective 15 July 2026).'},
 {id:'remotasks',n:'Remotasks',c:'ai',k:'no',w:'AI data work run by Scale AI.',pay:'—',out:'—',need:'—',u:'https://www.remotasks.com/',t:'Stopped working with Kenya in March 2024.'},
 {id:'dataannotation',n:'DataAnnotation',c:'ai',k:'no',w:'AI training and RLHF.',pay:'$20–50/hr where open',out:'PayPal',need:'—',u:'https://www.dataannotation.tech/',t:'General track takes only the US, Canada, UK, Ireland, NZ and Australia. A Swahili or multilingual track may open.'},
 {id:'mercor',n:'Mercor',c:'ai',k:'no',w:'Expert AI training contracts.',pay:'—',out:'—',need:'—',u:'https://www.mercor.com/',t:'Kenya is not on its supported countries page.'},
 {id:'prolific',n:'Prolific',c:'survey',k:'no',w:'Paid academic studies.',pay:'—',out:'—',need:'—',u:'https://www.prolific.com/',t:'Kenya can only join the waitlist.'}
 ];
-const CATS=[['all','All'],['ai','AI training'],['entry','Data entry'],['design','Graphic design'],['lang','Language and rating'],['survey','Surveys and microtasks'],['free','Freelance and jobs']];
+const CATS=[['all','All'],['niche','Few people do this'],['ai','AI training'],['entry','Data entry'],['design','Graphic design'],['lang','Language and rating'],['survey','Surveys and microtasks'],['free','Freelance and jobs']];
 const KN={yes:'Accepts Kenya',check:'Check first',no:'Not in Kenya',new:'Found online'};
 const ST=[['','Not started'],['interested','Want to apply'],['applied','Applied'],['test','Doing test'],['accepted','Accepted'],['active','Earning'],['paused','Paused'],['rejected','Rejected']];
 const BOARDS=[
@@ -182,6 +194,8 @@ const BOARDS=[
 ['We Work Remotely',q=>'https://weworkremotely.com/remote-jobs/search?term='+q],
 ['Remotive',q=>'https://www.google.com/search?q=site%3Aremotive.com+'+q],
 ['Remote OK',q=>'https://www.google.com/search?q=site%3Aremoteok.com+'+q],
+['Fuzu',q=>'https://www.google.com/search?q=site%3Afuzu.com+'+q+'+remote'],
+['MyJobMag Kenya',q=>'https://www.google.com/search?q=site%3Amyjobmag.co.ke+'+q],
 ['BrighterMonday',q=>'https://www.brightermonday.co.ke/jobs?q='+q],
 ['Upwork',q=>'https://www.upwork.com/nx/search/jobs/?q='+q],
 ['OneForma',q=>'https://www.google.com/search?q=site%3Aoneforma.com+'+q]];
@@ -237,12 +251,13 @@ document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)r
   if(b.dataset.k){kf=b.dataset.k;renderFind();return;}});
 $('#f').addEventListener('input',e=>{ff=e.target.value;renderFind();});
 const timers={};
-const WANT=[['ai','AI data training'],['entry','Data entry'],['design','Graphic design'],['lang','Swahili and language work'],['data','Data analysis'],['survey','Surveys and microtasks'],['full','Full-time remote jobs'],['free','Freelance projects']];
-let want=new Set(['ai','entry','design']),found=[],at=0;
+const WANT=[['niche','Few people do this'],['ai','AI data training'],['entry','Data entry'],['design','Graphic design'],['lang','Swahili and language work'],['data','Data analysis'],['survey','Surveys and microtasks'],['full','Full-time remote jobs'],['free','Freelance projects']];
+let want=new Set(['niche','ai','entry','design']),found=[],at=0;
 try{const w=JSON.parse(localStorage.getItem('rk-want')||'null');if(Array.isArray(w))want=new Set(w);}catch(e){}
 function renderWant(){$('#want').innerHTML=WANT.map(([v,l])=>`<button type="button" class="chip" data-want="${v}" aria-pressed="${want.has(v)}">${l}</button>`).join('');}
 function safeUrl(u){u=String(u||'');return /^https:\/\//i.test(u)?u:'';}
-const KW={ai:/\b(ai (trainer|tutor|data|writer|evaluat)|annotat|labell?ing|labell?er|rlhf|llm|rater|evaluator|prompt engineer|data (collection|specialist))/i,
+const KW={niche:/swahili|kiswahili|tester|testing|\bqa\b|assessor|evaluator|rater|transcri|caption|voice|speech|sign language|locali[sz]|linguist|kenya|africa/i,
+ai:/\b(ai (trainer|tutor|data|writer|evaluat)|annotat|labell?ing|labell?er|rlhf|llm|rater|evaluator|prompt engineer|data (collection|specialist))/i,
 entry:/data entry|typist|virtual assistant|administrative|admin assistant|data clerk|back office|data processor|bookkeep/i,
 design:/graphic|(?<!software |web |game |system |solution |hardware |instructional )designer|illustrat|visual design|motion design|canva|brand design|ui\/ux|ux\/ui|photoshop|figma/i,
 lang:/swahili|translat|transcri|linguist|interpreter|locali[sz]ation|language/i,
