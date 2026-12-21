@@ -100,7 +100,7 @@ h2{font-size:clamp(24px,3.4vw,32px);margin-bottom:6px}
 
 <main class="band"><div class="in">
   <section id="v-live">
-    <h2>Remote jobs open to Kenya right now</h2>
+    <h2>Global employers hiring Kenyans now</h2>
     <p class="hint">Live listings from Remotive, Remote OK, Jobicy and Arbeitnow (Europe): established job boards with companies from the US, UK, Europe, Canada and Australia. Only jobs open worldwide, to Africa or to Kenya are shown. Jobs marked "Check first" say EMEA or similar, so read the posting.</p>
     <p class="lbl" style="margin-top:12px">Look for</p>
     <div class="chips" id="want" role="group" aria-label="Kinds of work to look for"></div>
@@ -200,16 +200,33 @@ const P=[
 {id:'wikimedia',n:'Wikimedia Foundation',c:'global',k:'check',w:'Runs Wikipedia. Remote roles in many countries, sometimes for African languages and communities.',pay:'Salary',out:'Bank',need:'Application per role',u:'https://wikimediafoundation.org/about/jobs/',t:'Swahili and Africa community roles come up now and then.'},
 {id:'doist',n:'Doist',c:'global',k:'yes',w:'European company behind Todoist. Hires remote staff anywhere in the world.',pay:'Salary',out:'Bank',need:'Application and paid test',u:'https://doist.com/careers',t:'Few openings, but they truly hire from anywhere.'},
 {id:'toptal',n:'Toptal',c:'global',k:'yes',w:'Network of top freelancers for US and European clients: design, finance, data, project management.',pay:'High hourly rates',out:'Payoneer or bank',need:'Tough screening; only a few percent pass',u:'https://www.toptal.com/talent/apply',t:'Hard to enter, but pays like a developed-country job once you are in.'},
+{id:'crossover',n:'Crossover',c:'global',k:'yes',w:'US company hiring full-time remote staff worldwide, with a Kenya page: operations, support, sales, engineering.',pay:'Fixed USD salary, same worldwide',out:'Bank or Payoneer',need:'Cognitive test, skills test, project',u:'https://www.crossover.com/remote-jobs/kenya',t:'Pays the same rate in every country. Tests are hard and it tracks work time closely.'},
+{id:'deel',n:'Deel',c:'global',k:'yes',w:'US payroll company with staff in 100+ countries: support, sales, operations, marketing.',pay:'Salary',out:'Bank',need:'Application per role',u:'https://www.deel.com/careers',t:'Hires globally by design, so Kenya is usually fine. Check each role.'},
+{id:'remotecom',n:'Remote.com',c:'global',k:'yes',w:'Global employment company hiring staff worldwide: support, people operations, engineering.',pay:'Salary',out:'Bank',need:'Application per role',u:'https://remote.com/careers',t:'Roles often list Africa or EMEA time zones, which suit Kenya.'},
+{id:'oyster',n:'Oyster HR',c:'global',k:'yes',w:'Global hiring company with staff across Africa: customer success, marketing, engineering.',pay:'Salary',out:'Bank',need:'Application per role',u:'https://www.oysterhr.com/careers',t:'Has a strong Africa focus in its hiring.'},
+{id:'givedirectly',n:'GiveDirectly',c:'global',k:'yes',w:'US charity sending cash by M-Pesa, with Kenya offices: data, research, engineering, operations.',pay:'Salary',out:'Bank',need:'Application per role',u:'https://www.givedirectly.org/careers/',t:'Data and research roles fit people with statistics or survey skills.'},
+{id:'zapier',n:'Zapier',c:'global',k:'check',w:'All-remote US company: support, marketing, operations, engineering.',pay:'Salary',out:'Bank',need:'Application per role',u:'https://zapier.com/jobs',t:'Has a list of countries it can\'t hire in. Check it on each posting.'},
+{id:'buffer',n:'Buffer',c:'global',k:'check',w:'All-remote social media company: customer support, marketing, engineering.',pay:'Salary, published openly',out:'Bank',need:'Application per role',u:'https://buffer.com/journey',t:'Few openings, but they hire globally.'},
+{id:'grafana',n:'Grafana Labs',c:'global',k:'check',w:'Remote-first software company: support, developer relations, engineering.',pay:'Salary',out:'Bank',need:'Application per role',u:'https://grafana.com/about/careers/',t:'Many roles list EMEA, which can include Kenya. Read each post.'},
+{id:'foundever',n:'Foundever',c:'global',k:'yes',w:'Global customer support company that hires directly in Kenya for remote chat, email and phone support.',pay:'Monthly salary',out:'Bank or M-Pesa',need:'Interview and English test',u:'https://foundever.com/careers/',t:'Steady entry-level work. Night shifts are common for US clients.'},
+{id:'ttec',n:'TTEC',c:'global',k:'yes',w:'US customer and technical support company hiring Kenyans for remote support.',pay:'Monthly salary',out:'Bank',need:'Interview and tests',u:'https://www.ttecjobs.com/',t:'Good first remote job if you need steady pay.'},
+{id:'sutherland',n:'Sutherland',c:'global',k:'yes',w:'Global support and back-office company with Kenyan remote staff.',pay:'Monthly salary',out:'Bank',need:'Interview and tests',u:'https://www.sutherlandglobal.com/careers',t:'Back-office and data roles come up as well as calls.'},
+{id:'payoneer',n:'Payoneer',c:'global',k:'check',w:'Payments company with roles in many countries: support, compliance, sales.',pay:'Salary',out:'Bank',need:'Application per role',u:'https://www.payoneer.com/careers/',t:'Check each posting\'s location.'},
 {id:'outlier',n:'Outlier',c:'ai',k:'no',w:'AI training run by Scale AI.',pay:'—',out:'—',need:'—',u:'https://outlier.ai/',t:'Kenya is not on its country list (effective 15 July 2026).'},
 {id:'remotasks',n:'Remotasks',c:'ai',k:'no',w:'AI data work run by Scale AI.',pay:'—',out:'—',need:'—',u:'https://www.remotasks.com/',t:'Stopped working with Kenya in March 2024.'},
 {id:'dataannotation',n:'DataAnnotation',c:'ai',k:'no',w:'AI training and RLHF.',pay:'$20–50/hr where open',out:'PayPal',need:'—',u:'https://www.dataannotation.tech/',t:'General track takes only the US, Canada, UK, Ireland, NZ and Australia. A Swahili or multilingual track may open.'},
 {id:'mercor',n:'Mercor',c:'ai',k:'no',w:'Expert AI training contracts.',pay:'—',out:'—',need:'—',u:'https://www.mercor.com/',t:'Kenya is not on its supported countries page.'},
 {id:'prolific',n:'Prolific',c:'survey',k:'no',w:'Paid academic studies.',pay:'—',out:'—',need:'—',u:'https://www.prolific.com/',t:'Kenya can only join the waitlist.'}
 ];
-const CATS=[['all','All'],['niche','Few people do this'],['global','Global employers'],['ai','AI training'],['entry','Data entry'],['design','Graphic design'],['write','Writing'],['lang','Language and rating'],['survey','Surveys and microtasks'],['free','Freelance and jobs']];
+const CATS=[['global','Global employers'],['all','All'],['niche','Few people do this'],['ai','AI training'],['entry','Data entry'],['design','Graphic design'],['write','Writing'],['lang','Language and rating'],['survey','Surveys and microtasks'],['free','Freelance and jobs']];
 const KN={yes:'Accepts Kenya',check:'Check first',no:'Not in Kenya',new:'Found online'};
 const ST=[['','Not started'],['interested','Want to apply'],['applied','Applied'],['test','Doing test'],['accepted','Accepted'],['active','Earning'],['paused','Paused'],['rejected','Rejected']];
 const BOARDS=[
+['Greenhouse (global employers)',q=>'https://www.google.com/search?q=site%3Aboards.greenhouse.io+'+q+'+%28Kenya+OR+%22Remote+-+Worldwide%22+OR+%22Remote%2C+Africa%22+OR+EMEA%29'],
+['Lever (global employers)',q=>'https://www.google.com/search?q=site%3Ajobs.lever.co+'+q+'+%28Kenya+OR+Worldwide+OR+Africa%29'],
+['Ashby (global employers)',q=>'https://www.google.com/search?q=site%3Ajobs.ashbyhq.com+'+q+'+%28Kenya+OR+Worldwide+OR+Africa%29'],
+['Workable (global employers)',q=>'https://www.google.com/search?q=site%3Aapply.workable.com+'+q+'+%28Kenya+OR+Worldwide%29'],
+['LinkedIn worldwide',q=>'https://www.linkedin.com/jobs/search/?keywords='+q+'&location=Worldwide&f_WT=2'],
 ['LinkedIn',q=>'https://www.linkedin.com/jobs/search/?keywords='+q+'&location=Kenya&f_WT=2'],
 ['Google Jobs',q=>'https://www.google.com/search?q='+q+'+remote+jobs+Kenya&ibp=htl;jobs'],
 ['We Work Remotely',q=>'https://weworkremotely.com/remote-jobs/search?term='+q],
@@ -217,7 +234,6 @@ const BOARDS=[
 ['Remote OK',q=>'https://www.google.com/search?q=site%3Aremoteok.com+'+q],
 ['Fuzu',q=>'https://www.google.com/search?q=site%3Afuzu.com+'+q+'+remote'],
 ['MyJobMag Kenya',q=>'https://www.google.com/search?q=site%3Amyjobmag.co.ke+'+q],
-['LinkedIn worldwide',q=>'https://www.linkedin.com/jobs/search/?keywords='+q+'&location=Worldwide&f_WT=2'],
 ['Working Nomads',q=>'https://www.google.com/search?q=site%3Aworkingnomads.com+'+q],
 ['EU Remote Jobs',q=>'https://www.google.com/search?q=site%3Aeuremotejobs.com+'+q+'+worldwide'],
 ['Jobspresso',q=>'https://www.google.com/search?q=site%3Ajobspresso.co+'+q],
@@ -229,7 +245,7 @@ const SCAMS=[['A fee to register, train or unlock earnings','Every real platform
 const PAY=[['PayPal to M-Pesa','Link PayPal to M-Pesa through Safaricom\'s PayPal service, then withdraw in minutes.'],['Payoneer','Withdraw to a Kenyan bank account, then send to M-Pesa from your bank app.'],['Upwork direct to M-Pesa','Upwork can pay straight to M-Pesa, up to KSh 70,000 per withdrawal.'],['Deel or Wise','Used by micro1 and some contracts. Withdraw to a Kenyan bank.'],['Keep records','Note each payment for KRA. Online income is taxable.']];
 const $=s=>document.querySelector(s);
 const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-let cat='all',kf='open',ff='',track={};
+let cat='global',kf='open',ff='',track={};
 function lsGet(){try{return JSON.parse(localStorage.getItem('rk-track')||'{}')}catch(e){return {}}}
 function lsSet(){try{localStorage.setItem('rk-track',JSON.stringify(track))}catch(e){}}
 track=lsGet();
@@ -277,9 +293,9 @@ document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)r
   if(b.dataset.k){kf=b.dataset.k;renderFind();return;}});
 $('#f').addEventListener('input',e=>{ff=e.target.value;renderFind();});
 const timers={};
-const WANT=[['niche','Few people do this'],['ai','AI data training'],['entry','Data entry'],['design','Graphic design'],['write','Article and content writing'],['lang','Swahili and language work'],['data','Data analysis'],['survey','Surveys and microtasks'],['full','Full-time remote jobs'],['free','Freelance projects']];
-let want=new Set(['niche','ai','entry','design','write','survey']),found=[],at=0;
-try{const w=JSON.parse(localStorage.getItem('rk-want')||'null');if(Array.isArray(w))want=new Set(w);}catch(e){}
+const WANT=[['niche','Few people do this'],['ai','AI data training'],['entry','Data entry'],['design','Graphic design'],['write','Article and content writing'],['lang','Swahili and language work'],['data','Data analysis'],['survey','Surveys and microtasks'],['full','All global employers'],['free','Freelance projects']];
+let want=new Set(['full']),found=[],at=0;
+try{const w=JSON.parse(localStorage.getItem('rk-want2')||'null');if(Array.isArray(w))want=new Set(w);}catch(e){}
 function renderWant(){$('#want').innerHTML=WANT.map(([v,l])=>`<button type="button" class="chip" data-want="${v}" aria-pressed="${want.has(v)}">${l}</button>`).join('');}
 function safeUrl(u){u=String(u||'');return /^https:\/\//i.test(u)?u:'';}
 const KW={write:/writer|copywrit|content (writer|creator|marketing)|editor|blog|journalis|seo writer|technical writ/i,
@@ -339,7 +355,7 @@ $('#more').addEventListener('click',()=>{shown+=40;renderFound();});
 $('#jf').addEventListener('input',e=>{jf=e.target.value;shown=40;renderFound();});
 load(false);
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
-  if(b.dataset.want){const v=b.dataset.want;want.has(v)?want.delete(v):want.add(v);try{localStorage.setItem('rk-want',JSON.stringify([...want]))}catch(_){}renderWant();shown=40;renderFound();return;}
+  if(b.dataset.want){const v=b.dataset.want;want.has(v)?want.delete(v):want.add(v);try{localStorage.setItem('rk-want2',JSON.stringify([...want]))}catch(_){}renderWant();shown=40;renderFound();return;}
   if(b.dataset.trackf!=null){const o=found[+b.dataset.trackf];if(!o)return;const id='x-'+o.id;
     if(track[id]&&track[id].s)return;track[id]={s:'interested',note:'',n:o.c,u:o.u,w:o.t,pay:o.pay,ev:'From '+o.s+', '+o.loc};save(id);stats();renderFound();}});
 function save(id){const s=track[id]||{};s.t=Date.now();track[id]=s;lsSet();
