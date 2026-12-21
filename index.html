@@ -226,6 +226,10 @@ const BOARDS=[
 ['Lever (global employers)',q=>'https://www.google.com/search?q=site%3Ajobs.lever.co+'+q+'+%28Kenya+OR+Worldwide+OR+Africa%29'],
 ['Ashby (global employers)',q=>'https://www.google.com/search?q=site%3Ajobs.ashbyhq.com+'+q+'+%28Kenya+OR+Worldwide+OR+Africa%29'],
 ['Workable (global employers)',q=>'https://www.google.com/search?q=site%3Aapply.workable.com+'+q+'+%28Kenya+OR+Worldwide%29'],
+['Indeed worldwide',q=>'https://www.indeed.com/jobs?q='+q+'+%22worldwide%22&l=Remote'],
+['Indeed UK worldwide',q=>'https://uk.indeed.com/jobs?q='+q+'+%22worldwide%22&l=Remote'],
+['Indeed + Kenya',q=>'https://www.google.com/search?q=site%3Aindeed.com+'+q+'+remote+Kenya'],
+['Jobgether Kenya',q=>'https://jobgether.com/remote-jobs/kenya'],
 ['LinkedIn worldwide',q=>'https://www.linkedin.com/jobs/search/?keywords='+q+'&location=Worldwide&f_WT=2'],
 ['LinkedIn',q=>'https://www.linkedin.com/jobs/search/?keywords='+q+'&location=Kenya&f_WT=2'],
 ['Google Jobs',q=>'https://www.google.com/search?q='+q+'+remote+jobs+Kenya&ibp=htl;jobs'],
@@ -241,7 +245,7 @@ const BOARDS=[
 ['BrighterMonday',q=>'https://www.brightermonday.co.ke/jobs?q='+q],
 ['Upwork',q=>'https://www.upwork.com/nx/search/jobs/?q='+q],
 ['OneForma',q=>'https://www.google.com/search?q=site%3Aoneforma.com+'+q]];
-const SCAMS=[['A fee to register, train or unlock earnings','Every real platform here is free to join.'],['Recruiters only on WhatsApp or Telegram','Real recruiters use a company email and the official site.'],['Selling "verified" Outlier, Remotasks or Mercor accounts','The account gets frozen, usually with money in it.'],['Asking to use your M-Pesa line or bank to receive money for them','This can make you part of fraud.'],['Guaranteed daily pay, or pay for recruiting friends','Pyramid schemes are illegal in Kenya.'],['Apps that keep raising the withdrawal minimum','You will never reach it. Leave early.'],['Renting or buying someone else\'s writing or freelance account','Platforms ban it and keep the money. Academic writing for students is also cheating and often unpaid.'],['Paying for a "starter kit", certificate or unpaid test article','Real clients pay for samples or use short paid tests.']];
+const SCAMS=[['A fee to register, train or unlock earnings','Every real platform here is free to join.'],['Recruiters only on WhatsApp or Telegram','Real recruiters use a company email and the official site.'],['Selling "verified" Outlier, Remotasks or Mercor accounts','The account gets frozen, usually with money in it.'],['Asking to use your M-Pesa line or bank to receive money for them','This can make you part of fraud.'],['Guaranteed daily pay, or pay for recruiting friends','Pyramid schemes are illegal in Kenya.'],['Apps that keep raising the withdrawal minimum','You will never reach it. Leave early.'],['Renting or buying someone else\'s writing or freelance account','Platforms ban it and keep the money. Academic writing for students is also cheating and often unpaid.'],['Paying for a "starter kit", certificate or unpaid test article','Real clients pay for samples or use short paid tests.'],['Indeed or LinkedIn posts that move you to WhatsApp or Telegram','Fake "data entry" and "remote assistant" posts are common. Real ones interview by video and send a written contract.']];
 const PAY=[['PayPal to M-Pesa','Link PayPal to M-Pesa through Safaricom\'s PayPal service, then withdraw in minutes.'],['Payoneer','Withdraw to a Kenyan bank account, then send to M-Pesa from your bank app.'],['Upwork direct to M-Pesa','Upwork can pay straight to M-Pesa, up to KSh 70,000 per withdrawal.'],['Deel or Wise','Used by micro1 and some contracts. Withdraw to a Kenyan bank.'],['Keep records','Note each payment for KRA. Online income is taxable.']];
 const $=s=>document.querySelector(s);
 const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
